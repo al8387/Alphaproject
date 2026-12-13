@@ -16,3 +16,5 @@ local.properties
 
 # Local Firebase configuration
 /app/google-services.json
+
+/alpha-gemini-model.local

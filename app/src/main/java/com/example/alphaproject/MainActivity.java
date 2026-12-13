@@ -65,6 +65,7 @@ public class MainActivity extends AppCompatActivity {
             }
         });
         download.setOnClickListener(v -> downloadPhoto());
+        ScreenMenu.bind(this, MainActivity.class);
         if (!hasFirebase()) status.setText(R.string.missing_firebase);
     }
 

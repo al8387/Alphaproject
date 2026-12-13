@@ -15,4 +15,15 @@
     <string name="no_saved_photo">No profile photo has been saved yet.</string>
     <string name="photo_download_failed">Could not download the photo. Check the network and Firebase setup.</string>
     <string name="photo_downloaded">Profile photo downloaded from Firestore.</string>
+    <string name="chat_title">צ׳אט על Onitama</string>
+    <string name="chat_hint">אפשר לשאול על Onitama</string>
+    <string name="chat_send">שליחה</string>
+    <string name="chat_connecting">הצ׳אט נטען…</string>
+    <string name="chat_ready">אפשר לשאול את Gemini על חוקי המשחק או על אסטרטגיה.</string>
+    <string name="chat_not_configured">החיבור ל־Gemini עדיין לא פעיל בגרסה הזו.</string>
+    <string name="chat_thinking">ממתינים לתשובה מ־Gemini…</string>
+    <string name="chat_request_failed">לא התקבלה תשובה מ־Gemini. כדאי לבדוק את החיבור לאינטרנט ולנסות שוב.</string>
+    <string name="chat_exchange">השאלה: %1$s\n\nהתשובה של Gemini: %2$s</string>
+    <string name="screen_menu">תפריט מעבר בין מסכים</string>
+    <string name="menu_photo_title">צילום תמונת פרופיל</string>
 </resources>
