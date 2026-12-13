@@ -1,3 +1,18 @@
 <resources>
     <string name="app_name">Alpha project</string>
+    <string name="photo_title">Profile photo</string>
+    <string name="take_photo">Take photo</string>
+    <string name="download_photo">Download photo</string>
+    <string name="photo_ready">Take a photo or download your saved photo.</string>
+    <string name="no_camera">No camera app is available.</string>
+    <string name="photo_cancelled">No photo was taken.</string>
+    <string name="missing_firebase">Firebase is not configured. Add app/google-services.json and rebuild.</string>
+    <string name="photo_encode_failed">Could not prepare the photo for Firestore.</string>
+    <string name="saving_photo">Saving photo to Firestore…</string>
+    <string name="photo_saved">Profile photo saved to Firestore.</string>
+    <string name="photo_save_failed">Save failed. Check the network, anonymous sign-in and Firestore rules.</string>
+    <string name="downloading_photo">Downloading photo from Firestore…</string>
+    <string name="no_saved_photo">No profile photo has been saved yet.</string>
+    <string name="photo_download_failed">Could not download the photo. Check the network and Firebase setup.</string>
+    <string name="photo_downloaded">Profile photo downloaded from Firestore.</string>
 </resources>
