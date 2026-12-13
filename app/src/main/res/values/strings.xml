@@ -45,4 +45,7 @@
     <string name="reminder_stop">כיבוי תזכורת</string>
     <string name="reminder_notification_title">עוד לא שיחקת Onitama היום</string>
     <string name="reminder_notification_body">זה הזמן להיכנס ולשחק.</string>
+    <string name="sound_title">אפקט סאונד</string>
+    <string name="sound_play">השמעת צליל</string>
+    <string name="sound_playback_error">לא ניתן להשמיע את הצליל.</string>
 </resources>

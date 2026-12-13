@@ -24,6 +24,8 @@ final class ScreenMenu {
                     target = CanvasAnimationActivity.class;
                 } else if (item.getItemId() == R.id.menu_reminder) {
                     target = ReminderActivity.class;
+                } else if (item.getItemId() == R.id.menu_sound) {
+                    target = SoundEffectActivity.class;
                 } else {
                     return false;
                 }
