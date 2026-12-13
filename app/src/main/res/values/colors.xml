@@ -2,4 +2,6 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="canvas_square">#2675DB</color>
+    <color name="canvas_frame">#808080</color>
 </resources>

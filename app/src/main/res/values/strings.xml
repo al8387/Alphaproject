@@ -26,4 +26,7 @@
     <string name="chat_exchange">השאלה: %1$s\n\nהתשובה של Gemini: %2$s</string>
     <string name="screen_menu">תפריט מעבר בין מסכים</string>
     <string name="menu_photo_title">צילום תמונת פרופיל</string>
+    <string name="canvas_title">ציור ואנימציה</string>
+    <string name="canvas_description">משטח ציור. הריבוע נע מהפינה הימנית העליונה לפינה השמאלית התחתונה.</string>
+    <string name="canvas_start">הפעלת אנימציה</string>
 </resources>

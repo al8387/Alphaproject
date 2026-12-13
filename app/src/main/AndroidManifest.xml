@@ -14,6 +14,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AlphaProject">
         <activity
+            android:name=".CanvasAnimationActivity"
+            android:exported="false" />
+        <activity
             android:name=".OnitamaChatActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
