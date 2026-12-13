@@ -3,5 +3,6 @@
     <item android:id="@+id/menu_photo" android:title="@string/menu_photo_title" />
     <item android:id="@+id/menu_chat" android:title="@string/chat_title" />
     <item android:id="@+id/menu_canvas" android:title="@string/canvas_title" />
+    <item android:id="@+id/menu_reminder" android:title="@string/reminder_title" />
 </menu>
 

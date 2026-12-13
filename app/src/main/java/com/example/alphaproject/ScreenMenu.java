@@ -22,6 +22,8 @@ final class ScreenMenu {
                     target = OnitamaChatActivity.class;
                 } else if (item.getItemId() == R.id.menu_canvas) {
                     target = CanvasAnimationActivity.class;
+                } else if (item.getItemId() == R.id.menu_reminder) {
+                    target = ReminderActivity.class;
                 } else {
                     return false;
                 }

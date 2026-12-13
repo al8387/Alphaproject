@@ -29,4 +29,20 @@
     <string name="canvas_title">ציור ואנימציה</string>
     <string name="canvas_description">משטח ציור. הריבוע נע מהפינה הימנית העליונה לפינה השמאלית התחתונה.</string>
     <string name="canvas_start">הפעלת אנימציה</string>
+    <string name="reminder_title">תזכורת לשחק</string>
+    <string name="reminder_off">בחרו שעה לתזכורת אם עדיין לא שיחקתם היום.</string>
+    <string name="reminder_choose_time">בחירת שעה</string>
+    <string name="reminder_enabled">התזכורת הבאה: %1$s ב־%2$s, אם עוד לא שיחקתם.</string>
+    <string name="reminder_enabled_approx">התזכורת הבאה: %1$s סביב %2$s. להפעלה בזמן המדויק יש לאשר תזמון מדויק.</string>
+    <string name="reminder_today">היום</string>
+    <string name="reminder_tomorrow">מחר</string>
+    <string name="reminder_skips_today">סימנתם ששיחקתם היום, ולכן לא תופיע תזכורת היום.</string>
+    <string name="reminder_exact">אישור תזמון מדויק</string>
+    <string name="reminder_exact_unavailable">הגדרת תזמון מדויק אינה זמינה במכשיר הזה.</string>
+    <string name="reminder_notifications_off">התזכורת נשמרה. כדי לקבל אותה, יש לאפשר התראות בהגדרות Android.</string>
+    <string name="reminder_mark_played">שיחקתי היום (הדגמה)</string>
+    <string name="reminder_reset_played">ביטול הסימון ״שיחקתי היום״</string>
+    <string name="reminder_stop">כיבוי תזכורת</string>
+    <string name="reminder_notification_title">עוד לא שיחקת Onitama היום</string>
+    <string name="reminder_notification_body">זה הזמן להיכנס ולשחק.</string>
 </resources>
